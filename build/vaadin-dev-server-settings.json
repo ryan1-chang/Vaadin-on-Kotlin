@@ -1,0 +1,17 @@
+{
+  "frontendFolder": "C:/IdeaProjects/Vaadin-on-Kotlin/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "C:/IdeaProjects/Vaadin-on-Kotlin/frontend/generated/jar-resources",
+  "staticOutput": "C:/IdeaProjects/Vaadin-on-Kotlin/build/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "C:\\IdeaProjects\\Vaadin-on-Kotlin\\build\\classes\\META-INF\\VAADIN\\config",
+  "frontendBundleOutput": "C:\\IdeaProjects\\Vaadin-on-Kotlin\\build\\classes\\META-INF\\VAADIN\\webapp",
+  "devBundleOutput": "C:/IdeaProjects/Vaadin-on-Kotlin/build/dev-bundle/webapp",
+  "devBundleStatsOutput": "C:/IdeaProjects/Vaadin-on-Kotlin/build/dev-bundle/config",
+  "jarResourcesFolder": "C:/IdeaProjects/Vaadin-on-Kotlin/frontend/generated/jar-resources",
+  "themeName": "",
+  "clientServiceWorkerSource": "C:\\IdeaProjects\\Vaadin-on-Kotlin\\build\\sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}

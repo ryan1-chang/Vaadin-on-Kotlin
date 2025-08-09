@@ -1,0 +1,17 @@
+{
+  "productionMode": false,
+  "eagerServerLoad": false,
+  "npmFolder": "C:\\IdeaProjects\\Vaadin-on-Kotlin",
+  "node.version": "v20.10.0",
+  "node.download.root": "https://nodejs.org/dist/",
+  "frontendFolder": "C:\\IdeaProjects\\Vaadin-on-Kotlin\\frontend",
+  "connect.javaSourceFolder": "C:\\IdeaProjects\\Vaadin-on-Kotlin\\src\\main\\java",
+  "javaResourceFolder": "C:\\IdeaProjects\\Vaadin-on-Kotlin\\src\\main\\resources",
+  "connect.applicationProperties": "C:\\IdeaProjects\\Vaadin-on-Kotlin\\src\\main\\resources\\application.properties",
+  "connect.openApiFile": "C:\\IdeaProjects\\Vaadin-on-Kotlin\\build\\generated-resources\\openapi.json",
+  "project.frontend.generated": "C:\\IdeaProjects\\Vaadin-on-Kotlin\\frontend\\generated",
+  "pnpm.enable": false,
+  "bun.enable": false,
+  "require.home.node": false,
+  "build.folder": "build"
+}
